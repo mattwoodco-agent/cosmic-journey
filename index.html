@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌌 Cosmic Journey | Interactive Space Adventure</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="nebula"></div>
+    
+    <header>
+        <nav class="space-nav">
+            <h1>🌌 Cosmic Journey</h1>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#planets" class="nav-link">Planets</a>
+                <a href="#galaxies" class="nav-link">Galaxies</a>
+                <a href="#journey" class="nav-link">Journey</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="cosmic-title">Welcome to the Universe</h1>
+                <p class="cosmic-subtitle">Embark on an endless journey through space and time</p>
+                <button class="launch-button" onclick="startJourney()">🚀 Launch Journey</button>
+            </div>
+            
+            <div class="solar-system">
+                <div class="sun">☀️</div>
+                <div class="orbit orbit-1">
+                    <div class="planet planet-1">🌍</div>
+                </div>
+                <div class="orbit orbit-2">
+                    <div class="planet planet-2">🪐</div>
+                </div>
+                <div class="orbit orbit-3">
+                    <div class="planet planet-3">🔴</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="planets" class="planets-section">
+            <h2 class="section-title">🪐 Celestial Bodies</h2>
+            <div class="planets-grid">
+                <div class="planet-card earth">
+                    <div class="planet-icon">🌍</div>
+                    <h3>Earth</h3>
+                    <p>Our beautiful blue marble, the only known planet with life</p>
+                    <div class="planet-stats">
+                        <span>🌊 71% Water</span>
+                        <span>🌡️ 15°C Average</span>
+                        <span>🌙 1 Moon</span>
+                    </div>
+                </div>
+                
+                <div class="planet-card mars">
+                    <div class="planet-icon">🔴</div>
+                    <h3>Mars</h3>
+                    <p>The Red Planet, future home of human civilization</p>
+                    <div class="planet-stats">
+                        <span>🏜️ Desert World</span>
+                        <span>❄️ -80°C Average</span>
+                        <span>🌙 2 Moons</span>
+                    </div>
+                </div>
+                
+                <div class="planet-card jupiter">
+                    <div class="planet-icon">🪐</div>
+                    <h3>Jupiter</h3>
+                    <p>The gas giant protector of our solar system</p>
+                    <div class="planet-stats">
+                        <span>💨 Gas Giant</span>
+                        <span>🌀 Great Red Spot</span>
+                        <span>🌙 95 Moons</span>
+                    </div>
+                </div>
+                
+                <div class="planet-card saturn">
+                    <div class="planet-icon">🪐</div>
+                    <h3>Saturn</h3>
+                    <p>The ringed beauty with stunning ice rings</p>
+                    <div class="planet-stats">
+                        <span>💍 Magnificent Rings</span>
+                        <span>🎈 Less Dense Than Water</span>
+                        <span>🌙 146 Moons</span>
+                    </div>
+                </div>
+                
+                <div class="planet-card neptune">
+                    <div class="planet-icon">🔵</div>
+                    <h3>Neptune</h3>
+                    <p>The windy ice giant at the edge of our system</p>
+                    <div class="planet-stats">
+                        <span>💨 2100 km/h Winds</span>
+                        <span>🧊 Ice Giant</span>
+                        <span>🌙 16 Moons</span>
+                    </div>
+                </div>
+                
+                <div class="planet-card venus">
+                    <div class="planet-icon">🌕</div>
+                    <h3>Venus</h3>
+                    <p>The hottest planet with a toxic atmosphere</p>
+                    <div class="planet-stats">
+                        <span>🔥 462°C Surface</span>
+                        <span>☁️ Sulfuric Acid Clouds</span>
+                        <span>🌙 0 Moons</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galaxies" class="galaxies-section">
+            <h2 class="section-title">🌌 Galactic Wonders</h2>
+            <div class="galaxy-container">
+                <div class="galaxy-card">
+                    <h3>🌌 Milky Way</h3>
+                    <p>Our home galaxy with 400 billion stars</p>
+                    <div class="galaxy-visual milky-way">
+                        <div class="spiral-arm arm-1"></div>
+                        <div class="spiral-arm arm-2"></div>
+                        <div class="galactic-center"></div>
+                    </div>
+                </div>
+                
+                <div class="galaxy-card">
+                    <h3>🌀 Andromeda</h3>
+                    <p>Our nearest major galaxy neighbor</p>
+                    <div class="galaxy-visual andromeda">
+                        <div class="spiral-arm arm-1"></div>
+                        <div class="spiral-arm arm-2"></div>
+                        <div class="galactic-center"></div>
+                    </div>
+                </div>
+                
+                <div class="galaxy-card">
+                    <h3>💫 Black Hole</h3>
+                    <p>Mysterious cosmic vacuum cleaners</p>
+                    <div class="black-hole">
+                        <div class="event-horizon"></div>
+                        <div class="accretion-disk"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="journey-section">
+            <h2 class="section-title">🚀 Your Cosmic Adventure</h2>
+            <div class="journey-content">
+                <div class="spaceship-container">
+                    <div class="spaceship" id="spaceship">🚀</div>
+                    <div class="exhaust"></div>
+                </div>
+                
+                <div class="journey-controls">
+                    <h3>Mission Control</h3>
+                    <p>Take control of your spaceship and explore the universe!</p>
+                    <div class="control-buttons">
+                        <button onclick="flyToMars()">🔴 Fly to Mars</button>
+                        <button onclick="flyToJupiter()">🪐 Visit Jupiter</button>
+                        <button onclick="flyToGalaxy()">🌌 Exit Galaxy</button>
+                        <button onclick="returnHome()">🌍 Return Home</button>
+                    </div>
+                    <div class="speed-indicator">
+                        <span>Speed: <span id="speed">0</span> km/s</span>
+                    </div>
+                </div>
+                
+                <div class="cosmic-facts">
+                    <h3>🌟 Cosmic Facts</h3>
+                    <div class="fact-display" id="factDisplay">
+                        Click a destination to learn amazing space facts!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-space">
+            <h2 class="section-title">🎮 Interactive Universe</h2>
+            <div class="space-game">
+                <canvas id="spaceCanvas" width="800" height="400"></canvas>
+                <div class="game-controls">
+                    <p>Click and drag to create your own constellation! ⭐</p>
+                    <button onclick="clearCanvas()">🗑️ Clear Sky</button>
+                    <button onclick="addComet()">☄️ Add Comet</button>
+                    <button onclick="toggleNebula()">🌌 Toggle Nebula</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="space-footer">
+        <div class="footer-content">
+            <p>🌌 Cosmic Journey © 2026 | Explore the infinite universe</p>
+            <p>✨ "The universe is not only stranger than we imagine, it is stranger than we can imagine" ✨</p>
+        </div>
+        <div class="shooting-stars">
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
